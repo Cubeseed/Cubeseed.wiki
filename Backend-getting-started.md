@@ -1,6 +1,6 @@
 For now I won't link tutorials as I am not familiarized with most of the tech stack, so I prefer that we don't necessarily do the same things as introduction which might lead to some different approaches & hopefully better understanding.
 
-So far as a backend we are thinking of microservices providing a to be defined REST API.
+So far as a backend we are thinking of microservices providing a RESTful API (to be defined).
 Such microservices should be built using [Typescript](https://www.typescriptlang.org/), [Express](https://expressjs.com/) and [Sequelize](https://sequelize.org/) interacting with a [postgres](https://www.postgresql.org/) database.
 
 [Here](https://github.com/Cubeseed/Cubeseed/wiki/Processor-and-storage-user-group-links) are some links I've gathered that might help to get into the project. As the title indicates those might be valid for the Processor and storage user group which is the one I'm in, but mostly valid for anyone (I hope).
