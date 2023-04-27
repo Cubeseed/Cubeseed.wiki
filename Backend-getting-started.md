@@ -10,7 +10,7 @@ Such microservices should be built using [Typescript](https://www.typescriptlang
   + **[Typescript](https://www.typescriptlang.org/)**: do some hello world tutorial
   + **[Express](https://expressjs.com/)**: do some Typescript + express tutorial (or some express tutorial and translate to typescript)
   + **[Sequelize](https://sequelize.org/)** + **[postgres](https://www.postgresql.org/)**
-    * Setup a local postgres server, I find it easyer using [Docker](https://www.docker.com/) ([check this](https://github.com/Cubeseed/Cubeseed/wiki/Postgre-over-docker))but a local install should be fine.
+    * Setup a local postgres server, I find it easyer using [Docker](https://www.docker.com/) ([check this](https://github.com/Cubeseed/Cubeseed/wiki/Postgre-over-docker)) but a local install should be fine.
     * do some hello world tutorial for Sequelize + Express + Typescript
     * Play with some basic operations 
 
